@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="vNccgY9b2bIQ29pEAbPn" name="Page-1">
-        <mxGraphModel dx="632" dy="1623" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="870" dy="1912" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -8,7 +8,7 @@
                     <mxGeometry height="940" width="587" x="753" y="40" as="geometry"/>
                 </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap; background-color: rgb(253, 244, 255);&quot;&gt;Etapa Offline (Indexación y Evaluación)&lt;/span&gt;" vertex="1">
-                    <mxGeometry height="850" width="510" x="1480" y="-60" as="geometry"/>
+                    <mxGeometry height="1100" width="510" x="1480" y="-60" as="geometry"/>
                 </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-9" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-1" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-2">
                     <mxGeometry relative="1" as="geometry"/>
@@ -25,9 +25,6 @@
                 <mxCell id="__-HUnVjlf3LSOVPykXR-5" parent="1" style="html=1;aspect=fixed;autosizeText=0;fontSize=7;verticalAlign=middle;whiteSpace=wrap;" value="&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;Codificación&lt;/span&gt;&lt;div&gt;&lt;span&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;Semántica&lt;/span&gt;&lt;br style=&quot;--tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: light-dark(#3b82f680, #4c89ec80); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; box-sizing: border-box; border: 0px solid rgb(229, 231, 235); color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;(Texto natural a&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;vectores densos)&lt;/span&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="120" width="120" x="1840" y="90" as="geometry"/>
                 </mxCell>
-                <mxCell id="__-HUnVjlf3LSOVPykXR-14" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-6" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-13">
-                    <mxGeometry relative="1" as="geometry"/>
-                </mxCell>
                 <mxCell id="Q_W5pA4dzHSxD44dbz7S-7" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-6" style="edgeStyle=none;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-41">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
@@ -36,22 +33,25 @@
                         </Array>
                     </mxGeometry>
                 </mxCell>
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-1" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-6" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-13">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-6" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8.422764227642233;" value="&lt;span&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;Índice Invertido&lt;/span&gt;&lt;br style=&quot;--tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: light-dark(#3b82f680, #4c89ec80); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; box-sizing: border-box; border: 0px solid rgb(229, 231, 235); color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;(Términos,&lt;/span&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;frecuencias y&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;normas)&lt;/span&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="110" width="110" x="1685" y="250" as="geometry"/>
                 </mxCell>
-                <mxCell id="__-HUnVjlf3LSOVPykXR-15" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-8" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-13">
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-12" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-8" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="HFV8svlAI1C_y1yKDUI8-8">
                     <mxGeometry relative="1" as="geometry">
                         <Array as="points">
-                            <mxPoint x="1880" y="370"/>
-                            <mxPoint x="1880" y="445"/>
-                            <mxPoint x="1800" y="445"/>
+                            <mxPoint x="1900" y="930"/>
                         </Array>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="Q_W5pA4dzHSxD44dbz7S-6" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-8" style="edgeStyle=none;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-44">
-                    <mxGeometry relative="1" as="geometry">
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-13" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-8" style="edgeStyle=none;html=1;exitX=0.855;exitY=1;exitDx=0;exitDy=-2.4426016260162475;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-44">
+                    <mxGeometry relative="1" x="-0.0767" as="geometry">
                         <Array as="points">
-                            <mxPoint x="1900" y="875"/>
+                            <mxPoint x="1940" y="1020"/>
+                            <mxPoint x="1440" y="1020"/>
+                            <mxPoint x="1440" y="900"/>
                         </Array>
                     </mxGeometry>
                 </mxCell>
@@ -64,14 +64,18 @@
                 <mxCell id="__-HUnVjlf3LSOVPykXR-12" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-5" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="__-HUnVjlf3LSOVPykXR-8">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="__-HUnVjlf3LSOVPykXR-13" parent="1" style="html=1;aspect=fixed;autosizeText=0;fontSize=7;whiteSpace=wrap;" value="&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;Evaluación de los&lt;/span&gt;&lt;div&gt;&lt;span&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;4 Modelos&lt;/span&gt;&lt;br style=&quot;--tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: light-dark(#3b82f680, #4c89ec80); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; box-sizing: border-box; border: 0px solid rgb(229, 231, 235); color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;(Precision, Recall,&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;MAP y&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;divergencias)&lt;/span&gt;&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="120" width="120" x="1710" y="535" as="geometry"/>
+                <mxCell id="__-HUnVjlf3LSOVPykXR-13" parent="1" style="html=1;aspect=fixed;autosizeText=0;fontSize=7;whiteSpace=wrap;" value="&lt;font face=&quot;Recursive Variable, arial, sans-serif&quot; style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(118, 96, 164, 0.35) rgb(16, 13, 17);&quot;&gt;&lt;span style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(118, 96, 164, 0.35) rgb(16, 13, 17); font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;Jaccard, TF-IDF,&lt;/span&gt;&lt;/font&gt;&lt;div style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(118, 96, 164, 0.35) rgb(16, 13, 17);&quot;&gt;&lt;font face=&quot;Recursive Variable, arial, sans-serif&quot; style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(118, 96, 164, 0.35) rgb(16, 13, 17);&quot;&gt;&lt;span style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(118, 96, 164, 0.35) rgb(16, 13, 17); font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;BM25&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="130" width="130" x="1710" y="480" as="geometry"/>
                 </mxCell>
-                <mxCell id="__-HUnVjlf3LSOVPykXR-17" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-16" style="edgeStyle=none;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-13">
-                    <mxGeometry relative="1" as="geometry"/>
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-11" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-16" style="edgeStyle=none;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="HFV8svlAI1C_y1yKDUI8-2">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1680" y="740"/>
+                        </Array>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=45;" value="&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;Consultas y relevancias&lt;/span&gt;" vertex="1">
-                    <mxGeometry height="40" width="160" x="1690" y="690" as="geometry"/>
+                    <mxGeometry height="40" width="160" x="1600" y="795" as="geometry"/>
                 </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-25" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-19" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-20">
                     <mxGeometry relative="1" as="geometry"/>
@@ -121,18 +125,15 @@
                     <mxGeometry height="50" width="140" x="1140" y="335" as="geometry"/>
                 </mxCell>
                 <mxCell id="Q_W5pA4dzHSxD44dbz7S-5" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-26" style="edgeStyle=none;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-22">
-                    <mxGeometry relative="1" x="0.0284" as="geometry">
+                    <mxGeometry relative="1" x="-0.1036" as="geometry">
                         <Array as="points">
-                            <mxPoint x="1420" y="595"/>
+                            <mxPoint x="1605" y="360"/>
                             <mxPoint x="1420" y="360"/>
                         </Array>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-26" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8.422764227642233;fontColor=default;" value="&lt;font face=&quot;Recursive Variable, arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;Metricas y casos&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Recursive Variable, arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;precalculados&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="90" width="110" x="1540" y="550" as="geometry"/>
-                </mxCell>
-                <mxCell id="__-HUnVjlf3LSOVPykXR-27" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-13" style="edgeStyle=none;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="__-HUnVjlf3LSOVPykXR-26">
-                    <mxGeometry relative="1" as="geometry"/>
+                    <mxGeometry height="90" width="110" x="1550" y="675" as="geometry"/>
                 </mxCell>
                 <mxCell id="Q_W5pA4dzHSxD44dbz7S-2" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-35" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-41">
                     <mxGeometry relative="1" as="geometry"/>
@@ -153,11 +154,22 @@
                 <mxCell id="Q_W5pA4dzHSxD44dbz7S-4" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-41" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-46">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-3" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-41" style="edgeStyle=none;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-13">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-41" parent="1" style="html=1;autosizeText=0;fontSize=7;verticalAlign=middle;whiteSpace=wrap;" value="&lt;span&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;Cálculo sobre el&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;div&gt;&lt;span&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;índice invertido&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;según el modelo&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="90" width="130" x="1155" y="480" as="geometry"/>
                 </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-47" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-44" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-46">
                     <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-10" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-44" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="HFV8svlAI1C_y1yKDUI8-8">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1500" y="875"/>
+                            <mxPoint x="1500" y="930"/>
+                        </Array>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-44" parent="1" style="html=1;autosizeText=0;fontSize=7;verticalAlign=middle;whiteSpace=wrap;" value="&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;Búsqueda Vectorial&lt;/span&gt;&lt;br style=&quot;--tw-border-spacing-x: 0; --tw-border-spacing-y: 0; --tw-translate-x: 0; --tw-translate-y: 0; --tw-rotate: 0; --tw-skew-x: 0; --tw-skew-y: 0; --tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: light-dark(#fff, #000000); --tw-ring-color: light-dark(#3b82f680, #4c89ec80); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; box-sizing: border-box; border: 0px solid rgb(229, 231, 235); color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap; background-color: rgb(237, 240, 253);&quot;&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;por Similitud&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(40, 37, 61); font-family: &amp;quot;Recursive Variable&amp;quot;, arial, sans-serif; font-size: 14px; white-space: nowrap;&quot;&gt;coseno&lt;/span&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="90" width="130" x="1155" y="830" as="geometry"/>
@@ -176,6 +188,21 @@
                 </mxCell>
                 <mxCell id="__-HUnVjlf3LSOVPykXR-53" edge="1" parent="1" source="__-HUnVjlf3LSOVPykXR-1" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="__-HUnVjlf3LSOVPykXR-52">
                     <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-4" edge="1" parent="1" source="HFV8svlAI1C_y1yKDUI8-2" style="edgeStyle=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="__-HUnVjlf3LSOVPykXR-13">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-2" parent="1" style="html=1;aspect=fixed;autosizeText=0;fontSize=7;whiteSpace=wrap;" value="&lt;font face=&quot;Recursive Variable, arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;Metricas de&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Recursive Variable, arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;evaluación&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="80" x="1735" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-7" edge="1" parent="1" source="HFV8svlAI1C_y1yKDUI8-2" style="edgeStyle=none;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="__-HUnVjlf3LSOVPykXR-26">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-9" edge="1" parent="1" source="HFV8svlAI1C_y1yKDUI8-8" style="edgeStyle=none;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="HFV8svlAI1C_y1yKDUI8-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="HFV8svlAI1C_y1yKDUI8-8" parent="1" style="html=1;aspect=fixed;autosizeText=0;fontSize=7;whiteSpace=wrap;" value="&lt;font color=&quot;#28253d&quot; face=&quot;Recursive Variable, arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;Modelo semántico&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#28253d&quot; face=&quot;Recursive Variable, arial, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 14px; text-wrap-mode: nowrap;&quot;&gt;por embeddings&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="120" x="1715" y="870" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
